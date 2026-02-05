@@ -1,6 +1,8 @@
 # structureData
 practica de estructura de datos
 
+// enable scripts execution
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 // para compilar usar este comando:
 
 tsc filename.ts
