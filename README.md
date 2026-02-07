@@ -1,4 +1,7 @@
 # structureData
+
+to allow run scripts in windows (run in power shell): Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+
 practica de estructura de datos
 
 // para compilar usar este comando:
