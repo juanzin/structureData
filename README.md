@@ -1,3 +1,5 @@
+// enable script execution
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 # structureData
 practica de estructura de datos
 
